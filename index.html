@@ -1,0 +1,85 @@
+<!doctype html>
+<html lang="ko">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>빛의 성소</title>
+  <script type="module" crossorigin src="./build/index-CqaGabS4.js"></script>
+  <link rel="stylesheet" crossorigin href="./build/index-XL9Z8EpJ.css">
+</head>
+<body>
+  <canvas id="view"></canvas>
+
+  <div id="hud" class="hidden">
+    <div class="vitals">
+      <div class="meter hp" role="meter" aria-label="체력" aria-valuemin="0" aria-valuemax="100"><i class="lag"></i><i class="fill"></i></div>
+      <div class="meter st" role="meter" aria-label="기력" aria-valuemin="0" aria-valuemax="100"><i class="fill"></i></div>
+      <div id="flasks" class="flasks" aria-label="회복약"></div>
+    </div>
+  </div>
+
+  <div id="boss" class="hidden">
+    <div class="boss-head"><span class="boss-name"></span><b id="bossDamage"></b></div>
+    <div class="meter boss-bar" role="meter" aria-label="수호 기사 체력"><i class="lag"></i><i class="fill"></i></div>
+  </div>
+
+  <div id="lock" class="hidden" aria-hidden="true"></div>
+
+  <div id="banner" class="hidden" aria-live="assertive">
+    <p class="banner-text"></p>
+  </div>
+
+  <div id="fps" class="hidden" aria-hidden="true"></div>
+
+  <section id="title" class="overlay">
+    <div class="poster" aria-hidden="true"></div>
+    <div class="card">
+      <p class="eyebrow">SANCTUARY OF LIGHT</p>
+      <h1>빛의 성소</h1>
+      <p class="lead">보석을 지키던 기사가 빛을 삼키고<br />성소의 문을 닫았다</p>
+      <div class="loader"><div id="bar"></div></div>
+      <div class="actions">
+        <button id="start" disabled>불러오는 중</button>
+        <button id="titleSettings" class="ghost" type="button">그래픽 설정</button>
+      </div>
+      <p class="keys">WASD 이동 · Shift 달리기 · Space 구르기 · 왼쪽 클릭 베기 · F 강하게 베기 · 오른쪽 클릭 막기 · R 회복 · Q 대상 고정</p>
+      <p id="error" class="error hidden"></p>
+    </div>
+  </section>
+
+  <section id="pause" class="overlay dim hidden">
+    <div class="card small">
+      <h2>멈춤</h2>
+      <div class="actions center">
+        <button id="resume">계속</button>
+        <button id="pauseSettings" class="ghost" type="button">그래픽 설정</button>
+      </div>
+    </div>
+  </section>
+
+  <section id="retry" class="overlay hidden">
+    <div class="card small">
+      <button id="again">다시 도전</button>
+    </div>
+  </section>
+
+  <section id="end" class="overlay dim hidden">
+    <div class="card">
+      <p class="eyebrow">LIGHT RESTORED</p>
+      <h2>성소에 빛이 돌아왔다</h2>
+      <p class="record"><span>기록</span><b id="record">0:00.0</b></p>
+      <p class="best" id="best"></p>
+      <button id="restart">처음부터</button>
+    </div>
+  </section>
+
+  <section id="settings" class="hidden" aria-labelledby="settingsTitle">
+    <div class="panel">
+      <h2 id="settingsTitle">그래픽</h2>
+      <form id="settingsForm"></form>
+      <button id="settingsClose" type="button">닫기</button>
+    </div>
+  </section>
+
+</body>
+</html>
