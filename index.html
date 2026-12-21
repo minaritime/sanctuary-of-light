@@ -4,8 +4,8 @@
   <meta charset="utf-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1" />
   <title>빛의 성소</title>
-  <script type="module" crossorigin src="./build/index-CqaGabS4.js"></script>
-  <link rel="stylesheet" crossorigin href="./build/index-XL9Z8EpJ.css">
+  <script type="module" crossorigin src="./build/index-_SFX4jBt.js"></script>
+  <link rel="stylesheet" crossorigin href="./build/index-DfPevV6W.css">
 </head>
 <body>
   <canvas id="view"></canvas>
@@ -41,6 +41,7 @@
       <div class="actions">
         <button id="start" disabled>불러오는 중</button>
         <button id="titleSettings" class="ghost" type="button">그래픽 설정</button>
+        <a class="ghost" href="https://minaritime.github.io/">메인화면</a>
       </div>
       <p class="keys">WASD 이동 · Shift 달리기 · Space 구르기 · 왼쪽 클릭 베기 · F 강하게 베기 · 오른쪽 클릭 막기 · R 회복 · Q 대상 고정</p>
       <p id="error" class="error hidden"></p>
@@ -53,13 +54,17 @@
       <div class="actions center">
         <button id="resume">계속</button>
         <button id="pauseSettings" class="ghost" type="button">그래픽 설정</button>
+        <a class="ghost" href="https://minaritime.github.io/">메인화면</a>
       </div>
     </div>
   </section>
 
   <section id="retry" class="overlay hidden">
     <div class="card small">
-      <button id="again">다시 도전</button>
+      <div class="actions center">
+        <button id="again">다시 도전</button>
+        <a class="ghost" href="https://minaritime.github.io/">메인화면</a>
+      </div>
     </div>
   </section>
 
@@ -69,7 +74,10 @@
       <h2>성소에 빛이 돌아왔다</h2>
       <p class="record"><span>기록</span><b id="record">0:00.0</b></p>
       <p class="best" id="best"></p>
-      <button id="restart">처음부터</button>
+      <div class="actions center">
+        <button id="restart">처음부터</button>
+        <a class="ghost" href="https://minaritime.github.io/">메인화면</a>
+      </div>
     </div>
   </section>
 
