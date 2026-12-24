@@ -4,8 +4,8 @@
   <meta charset="utf-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1" />
   <title>빛의 성소</title>
-  <script type="module" crossorigin src="./build/index--JuIQ8Oq.js"></script>
-  <link rel="stylesheet" crossorigin href="./build/index-DfPevV6W.css">
+  <script type="module" crossorigin src="./build/index-CLiQ-UoF.js"></script>
+  <link rel="stylesheet" crossorigin href="./build/index-BotHXLS9.css">
 </head>
 <body>
   <canvas id="view"></canvas>
@@ -23,6 +23,21 @@
     <div class="meter boss-bar" role="meter" aria-label="수호 기사 체력"><i class="lag"></i><i class="fill"></i></div>
   </div>
 
+  <div id="journey" class="hidden">
+    <div class="shards" aria-label="빛 조각"><i aria-hidden="true"></i><b id="shards">0</b></div>
+    <div id="prompt" class="hidden"><kbd>E</kbd><span></span></div>
+    <p id="toast" class="hidden" aria-live="polite"></p>
+  </div>
+  <section id="rest" class="overlay dim hidden" aria-labelledby="restTitle">
+    <div class="card rest">
+      <p class="eyebrow" id="restAltar"></p>
+      <h2 id="restTitle">빛의 제단</h2>
+      <p class="rest-head"><span>빛 조각 <b id="restShards">0</b></span><span>단계 <b id="restLevel">1</b></span><span>다음 <b id="restCost">0</b></span></p>
+      <ul id="restStats" class="rest-stats"></ul>
+      <div class="rest-forge"><span>칼 <b id="forgeLevel">+0</b></span><span>강화석 <b id="forgeStones">0</b></span><button id="forge" type="button" class="ghost">벼린다</button></div>
+      <div class="actions center"><button id="restLeave" type="button">일어선다</button></div>
+    </div>
+  </section>
   <div id="lock" class="hidden" aria-hidden="true"></div>
 
   <div id="banner" class="hidden" aria-live="assertive">
@@ -30,6 +45,7 @@
   </div>
 
   <div id="fps" class="hidden" aria-hidden="true"></div>
+  <div id="fade" aria-hidden="true"></div>
 
   <section id="title" class="overlay">
     <div class="poster" aria-hidden="true"></div>
@@ -40,10 +56,11 @@
       <div class="loader"><div id="bar"></div></div>
       <div class="actions">
         <button id="start" disabled>불러오는 중</button>
+        <button id="newJourney" class="ghost hidden" type="button">처음부터</button>
         <button id="titleSettings" class="ghost" type="button">그래픽 설정</button>
         <a class="ghost" href="https://minaritime.github.io/">메인화면</a>
       </div>
-      <p class="keys">WASD 이동 · Shift 달리기 · Space 구르기 · 왼쪽 클릭 베기 · F 강하게 베기 · 오른쪽 클릭 막기 · R 회복 · Q 대상 고정</p>
+      <p class="keys">WASD 이동 · Shift 달리기 · Space 구르기 · 왼쪽 클릭 베기 · F 강하게 베기 · 오른쪽 클릭 막기 · C 쳐내기 · R 회복 · Q 대상 고정 · E 상호작용</p>
       <p id="error" class="error hidden"></p>
     </div>
   </section>
